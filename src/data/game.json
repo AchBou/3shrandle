@@ -1,0 +1,112 @@
+{
+  "settings": {
+    "startDate": "2026-12-07",
+    "timezone": "Africa/Casablanca"
+  },
+  "attributes": [
+    {
+      "id": "gender",
+      "label": "Gender",
+      "type": "single"
+    },
+    {
+      "id": "age",
+      "label": "Age",
+      "type": "number",
+      "tolerance": 1
+    },
+    {
+      "id": "height",
+      "label": "Height",
+      "type": "number",
+      "unit": "cm",
+      "tolerance": 3
+    },
+    {
+      "id": "city",
+      "label": "Neighborhood",
+      "type": "single"
+    },
+    {
+      "id": "job",
+      "label": "Job / Studies",
+      "type": "single"
+    },
+    {
+      "id": "hair",
+      "label": "Hair",
+      "type": "single"
+    },
+    {
+      "id": "met",
+      "label": "Met through",
+      "type": "multi"
+    },
+    {
+      "id": "joined",
+      "label": "Joined the group",
+      "type": "number"
+    }
+  ],
+  "friends": [
+    {
+      "id": "sample-amine",
+      "name": "Amine (sample)",
+      "nicknames": [
+        "Mino"
+      ],
+      "values": {
+        "gender": "Male",
+        "age": 24,
+        "height": 178,
+        "city": "Agdal",
+        "job": "Engineer",
+        "hair": "Black",
+        "met": [
+          "School",
+          "Football"
+        ],
+        "joined": 2014
+      }
+    },
+    {
+      "id": "sample-sara",
+      "name": "Sara (sample)",
+      "nicknames": [
+        "Souss"
+      ],
+      "values": {
+        "gender": "Female",
+        "age": 23,
+        "height": 165,
+        "city": "Hay Riad",
+        "job": "Student",
+        "hair": "Brown",
+        "met": [
+          "University"
+        ],
+        "joined": 2019
+      }
+    },
+    {
+      "id": "sample-yassine",
+      "name": "Yassine (sample)",
+      "nicknames": [
+        "Yass",
+        "Sinou"
+      ],
+      "values": {
+        "gender": "Male",
+        "age": 25,
+        "height": 182,
+        "city": "Agdal",
+        "job": "Designer",
+        "hair": "Bald",
+        "met": [
+          "Football"
+        ],
+        "joined": 2016
+      }
+    }
+  ]
+}
